@@ -112,23 +112,23 @@
       },
       "AWSSDK.CloudFormation": {
         "type": "Transitive",
-        "resolved": "3.7.11.7",
-        "contentHash": "HufJjxZ1kiZY0yy5kJL9EiSkyIVlc7bLX+ZOni0Y6LukqYI69n3YHJZ6VeuC3FQvLg3wcG5aoemlT+ZN6rLULQ==",
+        "resolved": "3.7.506.48",
+        "contentHash": "I/B4OfdFJQWkAaoGOZHBQKBfnYBFFjux29DvylykK9ZnpkWUg67IGX7T8TW/b6z4DP77NFtpi4rP1Ul+fMJAHw==",
         "dependencies": {
-          "AWSSDK.Core": "[3.7.12.12, 4.0.0)"
+          "AWSSDK.Core": "[3.7.501.1, 4.0.0)"
         }
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "3.7.12.12",
-        "contentHash": "nuPbGcXzY9dWtsRwzqzrqyLjqMwiCSBeLyUwd8T2bYtpPyvdZISffSTRecjkwPyCa33+q0qjKLZKtsu8LkDl0w=="
+        "resolved": "3.7.501.1",
+        "contentHash": "VZR0LRAawpn5FQwXNPzhOO8DHhfffhBSvcSZT1d0ctcZ+kmsz3tzTArZnTQ9Haf/TNEqNLzKupHfjV2ndWAL4A=="
       },
       "AWSSDK.EC2": {
         "type": "Transitive",
-        "resolved": "3.7.79",
-        "contentHash": "R2gQCX5q6BJuOdTdAtPDxq3hdG1BmqyW9Ji5zfO4Ok45Qly0ku3Ru3rCKEwLniUglQfnb5U3WZ0OaBX4fD8Log==",
+        "resolved": "3.7.556.5",
+        "contentHash": "8k8UWmQ34mKD0slTNbYz8a0qJIPdDdp8hV6CtNSqpun6biqUTUHBzsRX0Hj5oOSqg9/Sm8a0UGyh2R+R6lLLDQ==",
         "dependencies": {
-          "AWSSDK.Core": "[3.7.12.12, 4.0.0)"
+          "AWSSDK.Core": "[3.7.501.1, 4.0.0)"
         }
       },
       "Castle.Core": {
@@ -839,8 +839,8 @@
       "cythral.cloudformation.lambdanetworking": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.CloudFormation": "3.7.11.7",
-          "AWSSDK.EC2": "3.7.79",
+          "AWSSDK.CloudFormation": "3.7.506.48",
+          "AWSSDK.EC2": "3.7.556.5",
           "Amazon.CDK.Lib": "2.33.0",
           "Constructs": "10.0.99"
         }
