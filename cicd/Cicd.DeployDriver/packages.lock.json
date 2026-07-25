@@ -188,10 +188,10 @@
       "cythral.cloudformation.lambdanetworking": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.CloudFormation": "3.7.11.7",
-          "AWSSDK.EC2": "3.7.79",
-          "Amazon.CDK.Lib": "2.33.0",
-          "Constructs": "10.0.99"
+          "AWSSDK.CloudFormation": "[3.7.11.7, )",
+          "AWSSDK.EC2": "[3.7.79, )",
+          "Amazon.CDK.Lib": "[2.33.0, )",
+          "Constructs": "[10.0.99, )"
         }
       }
     }
